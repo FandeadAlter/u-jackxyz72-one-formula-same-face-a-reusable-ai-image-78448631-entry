@@ -33,3 +33,12 @@ in every scene. Checklist uses thresholds (mole side+size, shadow side,
 palette whitelist, finger count) not vibes. Slots carry defaults so a stranger
 can swap scene/pose/wardrobe/camera — or the whole FACE block for a new
 character — without touching STYLE+LIGHT.
+
+## Revision (2026-12-15)
+Checklist audit found only 3 of 4 anchors were verified: the L-part was never
+checked, and "gap if open" carried no size/location threshold. Checklist now
+reads "nick R,L-part only;2mm upper gap if open;" so every anchor in A has a
+pass/fail test. The +16 chars were funded by trimming context-redundant words
+("long-oval face"→"long-oval", "black bob hair"→"black bob",
+"shadows cam-R,cream rim cam-R"→"shadows+cream rim cam-R"), keeping the
+entry at 994/1000 chars with template, 3 scenes, and anchor string verbatim.
